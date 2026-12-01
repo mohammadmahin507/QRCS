@@ -1,0 +1,10 @@
+{
+  "name": "QRCS",
+  "description": "QR code scanner that captures, classifies, and exports scan history directly to CSV files and Google Sheets for record management.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
